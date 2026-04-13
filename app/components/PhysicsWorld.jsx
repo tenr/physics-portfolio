@@ -74,10 +74,10 @@ export default function PhysicsWorld() {
     // SIZE SYSTEM (🔥 key upgrade)
     // -----------------------------
     const sizeMap = {
-      small: 50,
-      medium: 50,
-      large: 70,
-      hero: 100,
+      small: 30,
+      medium: 40,
+      large: 60,
+      hero: 70,
     };
 
     // -----------------------------
@@ -227,7 +227,7 @@ export default function PhysicsWorld() {
       return [
         {
           texture: textures.nintendo,
-          size: "hero",
+          size: "medium",
           x: getSafeX(sizeMap.hero),
           y: -100,
           restitution: 0.7,
